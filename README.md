@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aakil Ahamed</h1>
-<h3 align="center">IT Undergraduate | Learning AI/ML, Data Science & Software Engineering</h3>
+<h3 align="center">Second Year IT Undergraduate at SLIIT | Learning AI/ML, Data Science & Software Engineering</h3>
 
 - 🌱 I’m currently following **BSc (Hons) in Information Technology**
 
