@@ -8,7 +8,7 @@
 
 <br />
 
-<a href="https://aakilahamed.me"><img src="https://img.shields.io/badge/Website-aakilahamed.me-F22B2B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://aakilahamed2005.github.io"><img src="https://img.shields.io/badge/Website-aakilahamed.me-F22B2B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="mailto:aakilahamed2005@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
