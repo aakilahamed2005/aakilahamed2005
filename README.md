@@ -1,24 +1,116 @@
-<h1 align="center">Hi 👋, I'm Aakil Ahamed</h1>
-<h3 align="center">Second Year IT Undergraduate at SLIIT | Learning AI/ML, Data Science & Software Engineering</h3>
+<div align="center">
 
-- 🌱 I’m currently following **BSc (Hons) in Information Technology**
+# Hi 👋, I'm Aakil Ahamed
 
-- 👨‍💻 All of my projects are available at [https://github.com/aakilahamed2005](https://github.com/aakilahamed2005)
+<a href="https://github.com/aakilahamed2005">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=8B949E&center=true&vCenter=true&width=600&lines=Second+Year+IT+Undergraduate+at+SLIIT;Learning+AI%2FML+%26+Data+Science;Software+Engineering+Enthusiast;I+like+learning%2C+solving+and+teaching" alt="Typing intro" />
+</a>
 
-- 📫 How to reach me **aakilahamed2005@gmail.com**
+<br />
 
-- ⚡ Fun fact **is that I like learning, solving and teaching**
+<a href="https://aakilahamed.me"><img src="https://img.shields.io/badge/Website-aakilahamed.me-F22B2B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="mailto:aakilahamed2005@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aakilahamed2005" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aakilahamed2005" height="30" width="40" /></a>
-<a href="https://instagram.com/aakilahamed_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aakilahamed_" height="30" width="40" /></a>
-<a href="https://medium.com/@aakilahamed2005" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@aakilahamed2005" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/aakilahamed2025" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="aakilahamed2025" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/aakilahamed2005" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="aakilahamed2005" height="30" width="40" /></a>
+</div>
+
+---
+
+### 🧑‍💻 About me
+
+- 🎓 Following a **BSc (Hons) in Information Technology** at SLIIT
+- 🤖 Exploring **AI/ML, Data Science and Software Engineering**
+- 🌱 Currently learning **TypeScript, Next.js and Linux**
+- ⚡ Fun fact: I like **learning, solving and teaching**
+
+---
+
+### 🛠️ Tech stack
+
+**Languages**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css&perline=10" alt="Languages" /></a>
+
+**Frontend**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=10" alt="Frontend" /></a>
+
+**Backend & Databases**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=spring,express,mongodb,mysql&perline=10" alt="Backend and databases" /></a>
+
+**AI / ML**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=sklearn&perline=10" alt="AI and ML" /></a>
+
+**Tools & Workflow**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,githubactions,linux&perline=10" alt="Tools" /></a>
+
+<details>
+<summary><b>📚 Currently learning</b></summary>
+<br />
+
+| Technology | Level |
+| ---------- | ----- |
+| <img src="https://skillicons.dev/icons?i=ts" height="20" /> TypeScript | 🟡 Learning |
+| <img src="https://skillicons.dev/icons?i=nextjs" height="20" /> Next.js | 🟡 Learning |
+| <img src="https://skillicons.dev/icons?i=linux" height="20" /> Linux | 🟠 Intermediate |
+
+</details>
+
+---
+
+### 🚧 Currently working on
+
+<!-- CURRENT:START -->
+_This section updates automatically._
+<!-- CURRENT:END -->
+
+---
+
+### 🌍 Open source projects
+
+<!-- OPENSOURCE:START -->
+_This section updates automatically._
+<!-- OPENSOURCE:END -->
+
+<p align="center">
+  <a href="https://github.com/aakilahamed2005?tab=repositories"><img src="https://img.shields.io/badge/See%20all%20projects-0A0A0A?style=for-the-badge&logo=github&logoColor=white" alt="See all projects" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <img src="https://www.vectorlogo.zone/logos/springio/springio-ar21.svg" alt="tensorflow" width="40" height="40"/></p>
+<sub>🤖 Projects update daily via GitHub Actions</sub>
 
+---
 
+### 📊 GitHub stats
+
+<details open>
+<summary><b>Show / hide</b></summary>
+<br />
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=aakilahamed2005&show_icons=true&hide_border=true&title_color=F22B2B&icon_color=F22B2B&text_color=6b6b6b&bg_color=00000000" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aakilahamed2005&layout=compact&hide_border=true&title_color=F22B2B&text_color=6b6b6b&bg_color=00000000" height="165" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=aakilahamed2005&hide_border=true&ring=F22B2B&fire=F22B2B&currStreakLabel=F22B2B&sideLabels=6b6b6b&currStreakNum=6b6b6b&sideNums=6b6b6b&dates=6b6b6b&stroke=dddddd&background=00000000" alt="GitHub streak" />
+
+</div>
+
+</details>
+
+---
+
+### 🤝 Connect with me
+
+<p>
+  <a href="https://linkedin.com/in/aakilahamed2005"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/aakilahamed_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://medium.com/@aakilahamed2005"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.youtube.com/c/aakilahamed2025"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.hackerrank.com/aakilahamed2005"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
+</p>
+
+<div align="center">
+  <sub>Thanks for stopping by ✨</sub>
+</div>
