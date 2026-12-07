@@ -63,7 +63,11 @@
 ### 🤝 Open Source Contributions
 
 <!-- CONTRIBUTIONS:START -->
-_This section updates automatically._
+| Repository | Latest contribution | PRs merged | When |
+| --- | --- | :---: | --- |
+| <img src="https://github.com/Mozilla-Campus-Club-of-SLIIT.png?size=40" width="20" height="20" align="center" /> [**Mozilla-Campus-Club-of-SLIIT/links-portal**](https://github.com/Mozilla-Campus-Club-of-SLIIT/links-portal) | [Feat/add delete link option](https://github.com/Mozilla-Campus-Club-of-SLIIT/links-portal/pull/67) | 2 | today |
+
+<sub>✅ 2 merged pull requests across 1 repository</sub>
 <!-- CONTRIBUTIONS:END -->
 
 <p align="center">
