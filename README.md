@@ -65,8 +65,8 @@
 <!-- CONTRIBUTIONS:START -->
 | Repository | Latest contribution | PRs merged | When |
 | --- | --- | :---: | --- |
-| <img src="https://github.com/IT25101463.png?size=40" width="20" height="20" align="center" /> [**IT25101463/Student_burnout_analysis**](https://github.com/IT25101463/Student_burnout_analysis) | [build : restructured the project folder](https://github.com/IT25101463/Student_burnout_analysis/pull/1) | 1 | yesterday |
-| <img src="https://github.com/Mozilla-Campus-Club-of-SLIIT.png?size=40" width="20" height="20" align="center" /> [**Mozilla-Campus-Club-of-SLIIT/links-portal**](https://github.com/Mozilla-Campus-Club-of-SLIIT/links-portal) | [Feat/add delete link option](https://github.com/Mozilla-Campus-Club-of-SLIIT/links-portal/pull/67) | 2 | 3 days ago |
+| <img src="https://github.com/IT25101463.png?size=40" width="20" height="20" align="center" /> [**IT25101463/Student_burnout_analysis**](https://github.com/IT25101463/Student_burnout_analysis) | [build : restructured the project folder](https://github.com/IT25101463/Student_burnout_analysis/pull/1) | 1 | 2 days ago |
+| <img src="https://github.com/Mozilla-Campus-Club-of-SLIIT.png?size=40" width="20" height="20" align="center" /> [**Mozilla-Campus-Club-of-SLIIT/links-portal**](https://github.com/Mozilla-Campus-Club-of-SLIIT/links-portal) | [Feat/add delete link option](https://github.com/Mozilla-Campus-Club-of-SLIIT/links-portal/pull/67) | 2 | 4 days ago |
 
 <sub>✅ 3 merged pull requests across 2 repositories</sub>
 <!-- CONTRIBUTIONS:END -->
