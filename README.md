@@ -65,10 +65,10 @@
 <!-- CONTRIBUTIONS:START -->
 | Repository | Latest contribution | PRs merged | When |
 | --- | --- | :---: | --- |
-| <img src="https://github.com/Mozilla-Campus-Club-of-SLIIT.png?size=40" width="20" height="20" align="center" /> [**Mozilla-Campus-Club-of-SLIIT/links-portal**](https://github.com/Mozilla-Campus-Club-of-SLIIT/links-portal) | [feat(links): track and display short link click counts](https://github.com/Mozilla-Campus-Club-of-SLIIT/links-portal/pull/75) | 4 | yesterday |
-| <img src="https://github.com/IT25101463.png?size=40" width="20" height="20" align="center" /> [**IT25101463/Student_burnout_analysis**](https://github.com/IT25101463/Student_burnout_analysis) | [feat(frontend): UI enhancement](https://github.com/IT25101463/Student_burnout_analysis/pull/3) | 3 | 5 days ago |
+| <img src="https://github.com/Mozilla-Campus-Club-of-SLIIT.png?size=40" width="20" height="20" align="center" /> [**Mozilla-Campus-Club-of-SLIIT/links-portal**](https://github.com/Mozilla-Campus-Club-of-SLIIT/links-portal) | [fix(links-table): fit all columns without horizontal overflow](https://github.com/Mozilla-Campus-Club-of-SLIIT/links-portal/pull/78) | 6 | today |
+| <img src="https://github.com/IT25101463.png?size=40" width="20" height="20" align="center" /> [**IT25101463/Student_burnout_analysis**](https://github.com/IT25101463/Student_burnout_analysis) | [feat(frontend): UI enhancement](https://github.com/IT25101463/Student_burnout_analysis/pull/3) | 3 | 6 days ago |
 
-<sub>✅ 7 merged pull requests across 2 repositories</sub>
+<sub>✅ 9 merged pull requests across 2 repositories</sub>
 <!-- CONTRIBUTIONS:END -->
 
 <p align="center">
